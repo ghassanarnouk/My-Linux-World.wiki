@@ -55,9 +55,12 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 4. To delete the character at the cursor type:  `x`\
 &nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to insert mode type: s\
 
-5. To insert or append text type:\
-       `i`   types inserted text   `<ESC>`         insert before the cursor\
-       `A`   types appended text   `<ESC>`         append after the line
+5. To insert or append text type:
+
+`i` inserts text before the cursor\
+`I` inserts text before the line\
+`a` appends text after the cursor\
+`A` appends text after the line
 
 6. To save all changes type:     `<ESC>   :w   <ENTER>`  to save without existing Vim.\
 
