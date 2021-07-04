@@ -1,1 +1,1 @@
-Welcome to the My-Linux-World wiki!
+Welcome to My-Linux-World Wiki!
