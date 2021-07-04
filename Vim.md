@@ -27,19 +27,19 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 
 ## Section 1.3: Text Editing - Deletion
 
-`x` deletes the character under the cursor
+`x` deletes the character under the cursor\
 `s` deletes the character under the cursor and switches to insert mode
 
 ## Section 1.4: Text Editing - Appending
 
-`i` inserts text before the cursor
-`I` inserts text before the line
-`a` appends text after the cursor
+`i` inserts text before the cursor\
+`I` inserts text before the line\
+`a` appends text after the cursor\
 `A` appends text after the line
 
 ## Section 1.5: Editing a File
 
-`:w <ENTER>` saves the file
+`:w <ENTER>` saves the file\
 `:wq <ENTER>` saves the file and exits the editor
 
 ## Section 1 Summary
