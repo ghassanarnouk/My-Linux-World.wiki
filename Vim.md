@@ -53,10 +53,9 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; OR type:     `<ESC>   :wq   <ENTER>`  to save the changes.
 
 4. To delete the character at the cursor type:  `x`\
-&nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to insert mode type: s\
+&nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to insert mode type: `s`
 
-5. To insert or append text type:
-
+5. To insert or append text type:\
 `i` inserts text before the cursor\
 `I` inserts text before the line\
 `a` appends text after the cursor\
