@@ -59,7 +59,7 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
        `i`   types inserted text   `<ESC>`         insert before the cursor\
        `A`   types appended text   `<ESC>`         append after the line
 
-6. To save all changes type:     `<ESC>   :w   <ENTER>`  without existing Vim.\
+6. To save all changes type:     `<ESC>   :w   <ENTER>`  to save without existing Vim.\
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
 
