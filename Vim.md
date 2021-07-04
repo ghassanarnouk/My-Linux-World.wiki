@@ -28,13 +28,18 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 ## Section 1.3: Text Editing - Deletion
 
 `x` deletes the character under the cursor
+`s` deletes the character under the cursor and switches to insert mode
 
 ## Section 1.4: Text Editing - Appending
 
-`A` inserts text at the end of the line
+`i` inserts text before the cursor
+`I` inserts text before the line
+`a` appends text after the cursor
+`A` appends text after the line
 
 ## Section 1.5: Editing a File
 
+`:w <ENTER>` saves the file
 `:wq <ENTER>` saves the file and exits the editor
 
 ## Section 1 Summary
@@ -47,12 +52,14 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 3. To exit Vim type:     `<ESC>   :q!   <ENTER>`  to trash all changes.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; OR type:     `<ESC>   :wq   <ENTER>`  to save the changes.
 
-4. To delete the character at the cursor type:  `x`
+4. To delete the character at the cursor type:  `x`\
+&nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to insert mode type: s\
 
-  5. To insert or append text type:\
-         `i`   types inserted text   `<ESC>`         insert before the cursor\
-         `A`   types appended text   `<ESC>`         append after the line
+5. To insert or append text type:\
+       `i`   types inserted text   `<ESC>`         insert before the cursor\
+       `A`   types appended text   `<ESC>`         append after the line
 
-Note: Pressing `<ESC>` will place you in Normal mode or will cancel
-      an unwanted and partially completed command.
+6. To save all changes type:     `<ESC>   :w   <ENTER>`  without existing Vim.\
+
+Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
 
