@@ -49,8 +49,8 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 4. To delete the character at the cursor type:  `x`
 
   5. To insert or append text type:\
-         `i`   type inserted text   `<ESC>`         insert before the cursor\
-         `A`   type appended text   `<ESC>`         append after the line
+         `i`   types inserted text   `<ESC>`         insert before the cursor\
+         `A`   types appended text   `<ESC>`         append after the line
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel
       an unwanted and partially completed command.
