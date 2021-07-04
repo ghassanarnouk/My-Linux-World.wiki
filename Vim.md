@@ -61,7 +61,7 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 `a` appends text after the cursor\
 `A` appends text after the line
 
-6. To save all changes type:     `<ESC>   :w   <ENTER>`  to save without existing Vim.\
+6. To save all changes type:     `<ESC>   :w   <ENTER>`  to save without existing Vim.
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
 
