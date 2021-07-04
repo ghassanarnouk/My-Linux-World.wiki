@@ -1,8 +1,7 @@
 # Introduction to Vim!
 
-⚡ My Vim notes
+⚡ My Vim notes - written in markdown
 
-## Table of contents
+## Section 1.1: Moving The Cursor
 
-## Moving The Cursor
 
