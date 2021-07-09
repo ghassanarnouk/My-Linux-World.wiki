@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-Section 1: [Uninstall Argon One Script]()\
-Section 2: [Customize Fan Settings]()
+Section 1: [Uninstall Argon One Script](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2#section-1-uninstall-argon-one-script)\
+Section 2: [Customize Fan Settings](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2#section-2-customize-fan-settings)
 
 ## Section 1: Uninstall Argon One Script
 
