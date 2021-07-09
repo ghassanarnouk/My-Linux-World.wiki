@@ -1,5 +1,3 @@
-# Introduction to Argon One M.2 Case!
-
 ✴️ My Argon One M.2 Raspberry Pi Case related notes - written in markdown.
 
 ## Table of Contents
