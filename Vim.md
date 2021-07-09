@@ -1,5 +1,3 @@
-# Introduction to Vim!
-
 ⚡ My Vim notes - written in markdown.
 
 ## Table of Contents
