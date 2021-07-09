@@ -1,4 +1,4 @@
-✴️ My Argon One M.2 Raspberry Pi Case related notes - written in markdown.
+〽️ My Argon One M.2 Raspberry Pi Case related notes - written in markdown.
 
 ## Table of Contents
 
