@@ -63,3 +63,50 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
 
+## Section 2.1: Text Editing - Deleting Words
+
+`dw` deletes from cursor to end of word\
+`diw` deletes only the word (ignores cursor position)\
+`daw` deletes the word and a space so the next word replaces it (ignores cursor position)
+
+Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragraph will be deleted, respectively.
+
+## Section 2.2: Text Editing - Deleting to EOL
+
+`d$` deletes from cursor position to EOL
+
+## Section 2.3: Operators and Motions
+
+`d` is the delete *operator* that is followed by a letter signifying a motion, in order for VIM to know what to delete
+
+List of *motions*:
+`w` - until the start of the next word (first character exclusive)\
+`e` - until end of current word (last character inclusive)\
+`$` - until EOL (last character inclusive)
+
+Note: Using these motions in Normal Mode will move cursor as specified.
+
+## Section 2.4: Counts and Motions
+
+`0` moves cursor to start of line
+
+`# motion` moves the cursor according to the motion, # times (i.e. 2w moves cursor over 2 words)
+
+## Section 2.5: Counts and Operators
+
+`d # motion` will delete according to the motion, # times
+
+Note: Specifying any other number before a command causes VIM to perform the command the specified amount of times.
+
+## Section 2.6: Deleting Lines
+
+`dd` deletes the entire line cursor is on\
+`#dd` will delete # lines
+
+## Section 2.7: Undo and Redo
+
+`u` undoes last change
+`U` undoes all changes to the entire line cursor is on
+`<kbd>Ctrl</kbd>+<kbd>r</kbd>` redoes last change
+
+## Section 2 Summary
