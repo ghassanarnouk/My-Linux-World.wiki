@@ -129,7 +129,7 @@ Note: Using these motions in Normal Mode will move cursor as specified.
 
 ## Section 2.4: Counts and Motions
 
-`0` moves cursor to start of line
+`0` moves cursor to start of line\
 `^` moves cursor to first non-blank character of line
 
 `# motion` moves the cursor according to the motion, # times (i.e. 2w moves cursor over 2 words)
@@ -224,7 +224,23 @@ Note: format for using `c` operator is `c # motion`.
 
 ## Section 4.1: Cursor Location
 
+`Ctrl-G` shows cursor location in file and file status\
+`gg` moves to top of file\
+`G` moves to bottom of file\
+`#G` moves to line #
+
 ## Section 4.2: Searching
+
+`/phrase` will search for next occurrence of *phrase* in file\
+`?phrase` will search for previous occurrence of *phrase* in file\
+`n` will search for same phrase again, forwards\
+`N` will search for same phrase again, backwards\
+`Ctrl-o` will bring you to where you previously were in file, backwards\
+`Ctrl-i` will bring you to where you previously were in file, forwards\
+`Ctrl-b` will move back a page (b ~ "back")\
+`Ctrl-f` will forwards a page (f ~ "forward")
+
+Note: First two search operators will enter Command Line Mode, but use all of these whilst in Normal Mode
 
 ## Section 4.3: Finding the Partner Parentheses
 
