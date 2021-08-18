@@ -27,13 +27,15 @@ Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wik
 </details>
 
 <details>
-<summary>Section 4</summary>
+<summary>Section 3</summary>
 
-Section 3.1: [Pasting]()
-Section 3.2: [Replacing]()
-Section 3.3: [Changing Text]()
-Section 3.4: [The Change Operator]()
+Section 3.1: [Pasting]()\
+Section 3.2: [Replacing]()\
+Section 3.3: [Changing Text]()\
+Section 3.4: [The Change Operator]()\
 [Section 3 Summary]()
+
+</details>
 
 ## Section 1.1: Moving The Cursor
 
