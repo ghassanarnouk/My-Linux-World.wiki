@@ -82,6 +82,7 @@ Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragra
 List of *motions*:\
 `w` - until the start of the next word (first character exclusive)\
 `e` - until end of current word (last character inclusive)\
+`b` - until the start of the previous word (first character inclusive)\
 `$` - until EOL (last character inclusive)
 
 Note: Using these motions in Normal Mode will move cursor as specified.
@@ -89,6 +90,7 @@ Note: Using these motions in Normal Mode will move cursor as specified.
 ## Section 2.4: Counts and Motions
 
 `0` moves cursor to start of line
+`^` moves cursor to first non-blank character of line
 
 `# motion` moves the cursor according to the motion, # times (i.e. 2w moves cursor over 2 words)
 
@@ -107,6 +109,35 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 `u` undoes last change\
 `U` undoes all changes to the entire line cursor is on\
-<kbd>Ctrl</kbd>+<kbd>r</kbd> redoes last change
+`Ctrl-r` redoes last change
 
 ## Section 2 Summary
+
+1. To delete words:\
+`dw` deletes from cursor to end of word\
+`diw` deletes word\
+`daw` deletes word and space (so next word replaces its spot)\
+`dis` deletes sentence (to ending punctuation)\
+`das` deletes sentence and replaces its spot with next one (to ending punctuation)\
+`dip` deletes paragraph\
+`dap` deletes paragraph and replaces its spot with next one
+
+2. To delete to EOL:\
+
+3. The format for a change command: `operator # motion`
+
+4. Cursor movements:\
+`0` moves cursor to start of line\
+`^` moves cursor to first non-blank character of line\
+`w` - moves cursor to first character of next word\
+`e` - moves cursor to last character of current word\
+`b` - moves cursor to first character of previous word\
+`$` - moves cursor to last character of the line
+
+5. To delete an entire line: `dd`
+
+6. To undo/redo:\
+`u` undoes last change\
+`U` undoes all changes on line\
+`Ctrl-r` redoes last change
+
