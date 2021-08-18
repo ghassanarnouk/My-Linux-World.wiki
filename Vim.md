@@ -29,7 +29,7 @@ Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wik
 <details>
 <summary>Section 3</summary>
 
-Section 3.1: [Pasting]()\
+Section 3.1: [Pasting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-31-pasting)\
 Section 3.2: [Replacing]()\
 Section 3.3: [Changing Text]()\
 Section 3.4: [The Change Operator]()\
