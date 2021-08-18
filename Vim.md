@@ -12,6 +12,7 @@ Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linu
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)
 </details>
+
 <details>
 <summary>Section 2</summary>
 
@@ -77,6 +78,8 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 6. To save all changes type:     `<ESC>   :w   <ENTER>`  to save without existing Vim.
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
+
+---
 
 ## Section 2.1: Deleting Words
 
@@ -154,5 +157,8 @@ Note: Specifying any other number before a command causes VIM to perform the com
 6. To undo/redo:\
 `u` undoes last change\
 `U` undoes all changes on line\
-`Ctrl-r` redoes last change
+`Ctrl-r` redoes last change:
 
+---
+
+## Section 3.1 
