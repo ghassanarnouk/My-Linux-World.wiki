@@ -79,7 +79,7 @@ Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragra
 
 `d` is the delete *operator* that is followed by a letter signifying a motion, in order for VIM to know what to delete
 
-List of *motions*:
+List of *motions*:\
 `w` - until the start of the next word (first character exclusive)\
 `e` - until end of current word (last character inclusive)\
 `$` - until EOL (last character inclusive)
@@ -105,8 +105,8 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 ## Section 2.7: Undo and Redo
 
-`u` undoes last change
-`U` undoes all changes to the entire line cursor is on
+`u` undoes last change\
+`U` undoes all changes to the entire line cursor is on\
 <kbd>Ctrl</kbd>+<kbd>r</kbd> redoes last change
 
 ## Section 2 Summary
