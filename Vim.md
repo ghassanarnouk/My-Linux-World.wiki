@@ -107,6 +107,6 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 `u` undoes last change
 `U` undoes all changes to the entire line cursor is on
-`<kbd>Ctrl</kbd>+<kbd>r</kbd>` redoes last change
+<kbd>Ctrl</kbd>+<kbd>r</kbd> redoes last change
 
 ## Section 2 Summary
