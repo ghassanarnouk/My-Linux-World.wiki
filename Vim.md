@@ -2,12 +2,17 @@
 
 ## Table of Contents
 
-Section 1.1: [Moving The Cursor](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-11-moving-the-cursor)\
+<details>
+  <summary>Section 1</summary>
+  
+  Section 1.1: [Moving The Cursor](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-11-moving-the-cursor)\
 Section 1.2: [Exiting Vim](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-12-existing-vim)\
 Section 1.3: [Text Editing - Deletion](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-13-text-editing---deletion)\
 Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-14-text-editing---appending)\
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)\
+</details>
+
 Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
 Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
 Section 2.3: [Operators and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-23-operators-and-motions)\
