@@ -43,7 +43,7 @@ Section 3.4: [The Change Operator](https://github.com/ghassanarnouk/My-Linux-Wor
 Section 4.1: [Cursor Location](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-41-cursor-location)\
 Section 4.2: [Searching](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-42-searching)\
 Section 4.3: [Finding the Partner Parentheses](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-43-finding-the-partner-parentheses)\
-Section 4.4: [Substituting]()\
+Section 4.4: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-43-substituting)\
 [Section 4 Summary]()
 
 </details>
