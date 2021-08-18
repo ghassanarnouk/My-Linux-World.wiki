@@ -40,7 +40,7 @@ Section 3.4: [The Change Operator](https://github.com/ghassanarnouk/My-Linux-Wor
 <details>
 <summary>Section 4: File Movement - Cursor Location, Searching, and Substituting</summary>
 
-Section 4.1: [Cursor Location Relative to Line #]()\
+Section 4.1: [Cursor Location](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-41-cursor-location-relative-to-line)\
 Section 4.1: [Searching]()\
 Section 4.1: [Finding the Partner Parentheses]()\
 Section 4.1: [Substituting]()\
@@ -222,7 +222,7 @@ Note: format for using `c` operator is `c # *motion*`
 
 ---
 
-## Section 4.1: Cursor Location Relative to Line #
+## Section 4.1: Cursor Location
 
 ## Section 4.2: Searching
 
