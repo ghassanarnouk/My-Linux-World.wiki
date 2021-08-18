@@ -33,7 +33,18 @@ Section 3.1: [Pasting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#
 Section 3.2: [Replacing](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-32-replacing)\
 Section 3.3: [Changing Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-33-changing-text)\
 Section 3.4: [The Change Operator](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-34-the-change-operator)\
-[Section 3 Summary]()
+[Section 3 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-3-summary)
+
+</details>
+
+<details>
+<summary>Section 4</summary>
+
+Section 4.1: [Cursor Location Relative to Line #]()\
+Section 4.1: [Searching]()\
+Section 4.1: [Finding the Partner Parentheses]()\
+Section 4.1: [Substituting]()\
+[Section 4 Summary]()
 
 </details>
 
@@ -211,4 +222,14 @@ Note: format for using `c` operator is `c # *motion*`
 
 ---
 
-## Section 4.1:
+## Section 4.1: Cursor Location Relative to Line #
+
+## Section 4.2: Searching
+
+## Section 4.3: Finding the Partner Parentheses
+
+## Section 4.3: Substituting
+
+## Section 4 Summary
+
+---
