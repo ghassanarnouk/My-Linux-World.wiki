@@ -32,7 +32,7 @@ Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wik
 Section 3.1: [Pasting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-31-pasting)\
 Section 3.2: [Replacing](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-32-replacing)\
 Section 3.3: [Changing Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-33-changing-text)\
-Section 3.4: [The Change Operator]()\
+Section 3.4: [The Change Operator](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-34-the-change-operator)\
 [Section 3 Summary]()
 
 </details>
