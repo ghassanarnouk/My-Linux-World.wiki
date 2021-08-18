@@ -3,7 +3,7 @@
 ## Table of Contents
 
 <details>
-  <summary>Section 1</summary>
+  <summary>Section 1: Basics</summary>
   
   Section 1.1: [Moving The Cursor](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-11-moving-the-cursor)\
 Section 1.2: [Exiting Vim](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-12-existing-vim)\
@@ -14,7 +14,7 @@ Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wi
 </details>
 
 <details>
-<summary>Section 2</summary>
+<summary>Section 2: Text Editing - Deleting, Undoing, and Redoing</summary>
 
 Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
 Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
@@ -27,7 +27,7 @@ Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wik
 </details>
 
 <details>
-<summary>Section 3</summary>
+<summary>Section 3: Text Editing - Pasting, Replacing, and Changing</summary>
 
 Section 3.1: [Pasting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-31-pasting)\
 Section 3.2: [Replacing](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-32-replacing)\
@@ -38,7 +38,7 @@ Section 3.4: [The Change Operator](https://github.com/ghassanarnouk/My-Linux-Wor
 </details>
 
 <details>
-<summary>Section 4</summary>
+<summary>Section 4: File Movement - Cursor Location, Searching, and Substituting</summary>
 
 Section 4.1: [Cursor Location Relative to Line #]()\
 Section 4.1: [Searching]()\
