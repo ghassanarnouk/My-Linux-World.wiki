@@ -26,6 +26,15 @@ Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wik
 [Section 2 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-2-summary)
 </details>
 
+<details>
+<summary>Section 4</summary>
+
+Section 3.1: [Pasting]()
+Section 3.2: [Replacing]()
+Section 3.3: [Changing Text]()
+Section 3.4: [The Change Operator]()
+[Section 3 Summary]()
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -42,7 +51,7 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 ## Section 1.3: Text Editing - Deletion
 
 `x` deletes the character under the cursor\
-`s` deletes the character under the cursor and switches to insert mode
+`s` deletes the character under the cursor and switches to Insert Mode
 
 ## Section 1.4: Text Editing - Appending
 
@@ -67,7 +76,7 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; OR type:     `<ESC>   :wq   <ENTER>`  to save the changes.
 
 4. To delete the character at the cursor type:  `x`\
-&nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to insert mode type: `s`
+&nbsp;&nbsp;&nbsp; To delete the character at the cursor and switch to Insert Mode type: `s`
 
 5. To insert or append text type:\
 `i` inserts text before the cursor\
@@ -161,4 +170,43 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 ---
 
-## Section 3.1 
+## Section 3.1: Pasting
+
+`p` pastes previously yanked/deleted text after cursor\
+`P` pastes previously yanked/deleted text before cursor
+
+## Section 3.2: Replacing
+
+`r + *ch* ` replaces character cursor is on with *ch*\
+`R` enters *Replace Mode* and allows the writing over of text (replacing of many characters)
+
+## Section 3.3: Changing Text
+
+`c + *motion*` deletes according to specified *motion* and enters Insert Mode\
+`cc` deletes entire line and enters Insert Mode\
+`C` deletes from cursor to EOL and enters Insert Mode
+
+## Section 3.4: The Change Operator
+
+Format for using `c`: `c # *motion*`
+
+## Section 3 Summary
+
+1. Pasting:
+`p` pastes previously yanked/deleted text after cursor\
+`P` pastes previously yanked/deleted text before cursor
+
+2. Replacing:
+`r + *ch* ` replaces character cursor is on with *ch*\
+`R` enters *Replace Mode* and allows the writing over of text (replacing of many characters)
+
+3. Changing:
+`c + *motion*` deletes according to specified *motion* and enters Insert Mode\
+`cc` deletes entire line and enters Insert Mode\
+`C` deletes from cursor to EOL and enters Insert Mode
+
+Note: format for using `c` operator is `c # *motion*`
+
+---
+
+## Section 4.1:
