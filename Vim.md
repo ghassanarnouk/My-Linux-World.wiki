@@ -10,8 +10,11 @@ Section 1.2: [Exiting Vim](https://github.com/ghassanarnouk/My-Linux-World/wiki/
 Section 1.3: [Text Editing - Deletion](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-13-text-editing---deletion)\
 Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-14-text-editing---appending)\
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
-[Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)\
+[Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)
 </details>
+
+<details>
+<summary>Section 2</summary>
 
 Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
 Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
@@ -21,6 +24,7 @@ Section 2.5: [Counts and Operators](https://github.com/ghassanarnouk/My-Linux-Wo
 Section 2.6: [Deleting Lines](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-26-deleting-lines)\
 Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-27-undo-and-redo)\
 [Section 2 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-2-summary)
+</details>
 
 ## Section 1.1: Moving The Cursor
 
