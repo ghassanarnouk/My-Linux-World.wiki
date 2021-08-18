@@ -190,7 +190,7 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 ## Section 3.2: Replacing
 
-`r + ch` replaces character cursor is on with ch\
+`r + ch` replaces character cursor is on with *ch*\
 `R` enters Replace Mode and allows the writing over of text (replacing of many characters)
 
 ## Section 3.3: Changing Text
@@ -210,11 +210,11 @@ Format for using `c`: `c # motion`
 `P` pastes previously yanked/deleted text before cursor
 
 2. Replacing:\
-`r + ch` replaces character cursor is on with ch\
+`r + ch` replaces character cursor is on with *ch*\
 `R` enters *Replace Mode* and allows the writing over of text (replacing of many characters)
 
 3. Changing\
-`c + motion` deletes according to specified *motion* and enters Insert Mode\
+`c + motion` deletes according to specified motion and enters Insert Mode\
 `cc` deletes entire line and enters Insert Mode\
 `C` deletes from cursor to EOL and enters Insert Mode
 
@@ -240,7 +240,7 @@ Note: format for using `c` operator is `c # motion`.
 `Ctrl-b` will move back a page (b ~ "back")\
 `Ctrl-f` will forwards a page (f ~ "forward")
 
-Note: First two search operators will enter Command Line Mode, but use all of these whilst in Normal Mode
+Note: First two search operators will enter Command Line Mode, but use all of these whilst in Normal Mode.
 
 ## Section 4.3: Finding the Partner Parentheses
 
