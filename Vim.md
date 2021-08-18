@@ -12,7 +12,6 @@ Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linu
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)
 </details>
-
 <details>
 <summary>Section 2</summary>
 
