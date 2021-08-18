@@ -13,7 +13,7 @@ Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/w
 Section 2.3: [Operators and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-23-operators-and-motions)\
 Section 2.4: [Counts and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-24-counts-and-motions)\
 Section 2.5: [Counts and Operators](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-25-counts-and-operators)\
-Section 2.6: [Deleting Lines]()\
+Section 2.6: [Deleting Lines](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-26-deleting-lines)\
 Section 2.7: [Undo and Redo]()\
 [Section 2 Summary]()
 
