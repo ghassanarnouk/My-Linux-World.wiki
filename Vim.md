@@ -8,14 +8,14 @@ Section 1.3: [Text Editing - Deletion](https://github.com/ghassanarnouk/My-Linux
 Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-14-text-editing---appending)\
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)\
-Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)
-Section 2.2: [Deleting to EOL]()
-Section 2.3: [Operators and Motions]()
-Section 2.4: [Counts and Motions]()
-Section 2.5: [Counts and Operators]()
-Section 2.6: [Deleting Lines]()
-Section 2.7: [Undo and Redo]()
-[Section 2 Summary]()
+Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
+Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
+Section 2.3: [Operators and Motions]()\
+Section 2.4: [Counts and Motions]()\
+Section 2.5: [Counts and Operators]()\
+Section 2.6: [Deleting Lines]()\
+Section 2.7: [Undo and Redo]()\
+[Section 2 Summary]()\
 
 ## Section 1.1: Moving The Cursor
 
