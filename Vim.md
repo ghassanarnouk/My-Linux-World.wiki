@@ -8,7 +8,14 @@ Section 1.3: [Text Editing - Deletion](https://github.com/ghassanarnouk/My-Linux
 Section 1.4: [Text Editing - Appending](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-14-text-editing---appending)\
 Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-15-editing-a-file)\
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)\
-Section 2.1: [Deletion Commands]()
+Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)
+Section 2.2: [Deleting to EOL]()
+Section 2.3: [Operators and Motions]()
+Section 2.4: [Counts and Motions]()
+Section 2.5: [Counts and Operators]()
+Section 2.6: [Deleting Lines]()
+Section 2.7: [Undo and Redo]()
+[Section 2 Summary]()
 
 ## Section 1.1: Moving The Cursor
 
@@ -63,7 +70,7 @@ To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
 
 Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted and partially completed command.
 
-## Section 2.1: Text Editing - Deleting Words
+## Section 2.1: Deleting Words
 
 `dw` deletes from cursor to end of word\
 `diw` deletes only the word (ignores cursor position)\
@@ -71,7 +78,7 @@ Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted 
 
 Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragraph will be deleted, respectively.
 
-## Section 2.2: Text Editing - Deleting to EOL
+## Section 2.2: Deleting to EOL
 
 `d$` deletes from cursor position to EOL
 
