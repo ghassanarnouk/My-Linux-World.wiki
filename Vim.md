@@ -15,7 +15,7 @@ Section 2.4: [Counts and Motions](https://github.com/ghassanarnouk/My-Linux-Worl
 Section 2.5: [Counts and Operators](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-25-counts-and-operators)\
 Section 2.6: [Deleting Lines](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-26-deleting-lines)\
 Section 2.7: [Undo and Redo](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-27-undo-and-redo)\
-[Section 2 Summary]()
+[Section 2 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-2-summary)
 
 ## Section 1.1: Moving The Cursor
 
@@ -129,7 +129,7 @@ Note: Specifying any other number before a command causes VIM to perform the com
 `dip` deletes paragraph\
 `dap` deletes paragraph and replaces its spot with next one
 
-2. To delete to EOL:\
+2. To delete to EOL: `d$`
 
 3. The format for a change command: `operator # motion`
 
