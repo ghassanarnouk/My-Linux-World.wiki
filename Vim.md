@@ -10,12 +10,12 @@ Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wi
 [Section 1 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-1-summary)\
 Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
 Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
-Section 2.3: [Operators and Motions]()\
+Section 2.3: [Operators and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-23-operators-and-motions)\
 Section 2.4: [Counts and Motions]()\
 Section 2.5: [Counts and Operators]()\
 Section 2.6: [Deleting Lines]()\
 Section 2.7: [Undo and Redo]()\
-[Section 2 Summary]()\
+[Section 2 Summary]()
 
 ## Section 1.1: Moving The Cursor
 
