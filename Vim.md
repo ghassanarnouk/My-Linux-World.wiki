@@ -190,35 +190,35 @@ Note: Specifying any other number before a command causes VIM to perform the com
 
 ## Section 3.2: Replacing
 
-`r + *ch* ` replaces character cursor is on with *ch*\
-`R` enters *Replace Mode* and allows the writing over of text (replacing of many characters)
+`r + ch` replaces character cursor is on with ch\
+`R` enters Replace Mode and allows the writing over of text (replacing of many characters)
 
 ## Section 3.3: Changing Text
 
-`c + *motion*` deletes according to specified *motion* and enters Insert Mode\
+`c + *motion*` deletes according to specified motion and enters Insert Mode\
 `cc` deletes entire line and enters Insert Mode\
 `C` deletes from cursor to EOL and enters Insert Mode
 
 ## Section 3.4: The Change Operator
 
-Format for using `c`: `c # *motion*`
+Format for using `c`: `c # motion`
 
 ## Section 3 Summary
 
-1. Pasting:
+1. Pasting:\
 `p` pastes previously yanked/deleted text after cursor\
 `P` pastes previously yanked/deleted text before cursor
 
-2. Replacing:
-`r + *ch* ` replaces character cursor is on with *ch*\
+2. Replacing:\
+`r + ch` replaces character cursor is on with ch\
 `R` enters *Replace Mode* and allows the writing over of text (replacing of many characters)
 
-3. Changing:
-`c + *motion*` deletes according to specified *motion* and enters Insert Mode\
+3. Changing\
+`c + motion` deletes according to specified *motion* and enters Insert Mode\
 `cc` deletes entire line and enters Insert Mode\
 `C` deletes from cursor to EOL and enters Insert Mode
 
-Note: format for using `c` operator is `c # *motion*`
+Note: format for using `c` operator is `c # motion`.
 
 ---
 
