@@ -244,8 +244,41 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 ## Section 4.3: Finding the Partner Parentheses
 
+`%` finds matching bracket of one cursor is on
+
 ## Section 4.4: Substituting
 
+`:s/old/new` substitutes first occurrence of *old* for *new* in line\
+`:s/old/new/g` substitutes all occurrences of *old* for *new* in line (g ~ "globally")\
+`:#,#s/old/new/g` substitutes all occurrences of *old* for *new* between lines # to # (first number, second number)\
+`:%s/old/new/g` substitutes all occurrences of *old* for *new* in document\
+`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change
+
 ## Section 4 Summary
+
+1. Moving around the file:
+`Ctrl-G` shows cursor location in file and file status\
+`gg` moves to top of file\
+`G` moves to bottom of file\
+`#G` moves to line #
+
+2. Searching and Navigating:
+`/phrase` will search for next occurrence of *phrase* in file\
+`?phrase` will search for previous occurrence of *phrase* in file\
+`n` will search for same phrase again, forwards\
+`N` will search for same phrase again, backwards\
+`Ctrl-o` will bring you to where you previously were in file, backwards\
+`Ctrl-i` will bring you to where you previously were in file, forwards\
+`Ctrl-b` will move back a page (b ~ "back")\
+`Ctrl-f` will forwards a page (f ~ "forward")
+
+3. To find matching parentheses/bracket of one cursor is on: `%`
+
+4. To substitute one word for another:
+`:s/old/new` substitutes first occurrence of *old* for *new* in line\
+`:s/old/new/g` substitutes all occurrences of *old* for *new* in line (g ~ "globally")\
+`:#,#s/old/new/g` substitutes all occurrences of *old* for *new* between lines # to # (first number, second number)\
+`:%s/old/new/g` substitutes all occurrences of *old* for *new* in document\
+`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change
 
 ---
