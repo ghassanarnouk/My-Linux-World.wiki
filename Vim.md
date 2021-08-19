@@ -256,13 +256,13 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 ## Section 4 Summary
 
-1. Moving around the file:
+1. Moving around the file:\
 `Ctrl-G` shows cursor location in file and file status\
 `gg` moves to top of file\
 `G` moves to bottom of file\
 `#G` moves to line #
 
-2. Searching and Navigating:
+2. Searching and Navigating:\
 `/phrase` will search for next occurrence of *phrase* in file\
 `?phrase` will search for previous occurrence of *phrase* in file\
 `n` will search for same phrase again, forwards\
@@ -274,7 +274,7 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 3. To find matching parentheses/bracket of one cursor is on: `%`
 
-4. To substitute one word for another:
+4. To substitute one word for another:\
 `:s/old/new` substitutes first occurrence of *old* for *new* in line\
 `:s/old/new/g` substitutes all occurrences of *old* for *new* in line (g ~ "globally")\
 `:#,#s/old/new/g` substitutes all occurrences of *old* for *new* between lines # to # (first number, second number)\
