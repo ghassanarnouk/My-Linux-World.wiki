@@ -55,7 +55,7 @@ Section 5.1: [External Shell Commands](https://github.com/ghassanarnouk/My-Linux
 Section 5.2: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-52)\
 Section 5.3: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-53)\
 Section 5.4: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-54)\
-[Section 5 Summary]()
+[Section 5 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-5-summary)
 
 </details>
 
