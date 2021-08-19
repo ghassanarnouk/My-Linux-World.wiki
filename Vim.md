@@ -273,7 +273,7 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 `G` moves to bottom of file\
 `#G` moves to line #
 
-2. Searching and Navigating:\
+2. Searching and navigating:\
 `/phrase` will search for next occurrence of *phrase* in file\
 `?phrase` will search for previous occurrence of *phrase* in file\
 `n` will search for same phrase again, forwards\
@@ -300,10 +300,38 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 Notes: (1) Can include arguments, (2) Finish execution by hitting <Enter>.
 
-## Section 5.2: 
+## Section 5.2: Saving a File
 
-## Section 5.3:
+`:w filename` will saves changes of a file with name *filename*\
+`:w` will save changes (use this after it has already been named)
 
-## Section 5.4:
+Note: Using external command, as indicated in Section 5.1, can remove a file with `:!rm filename`.
+
+## Section 5.3: Selecting Text - Visual Modes
+
+`v` enters Visual Mode (move cursor to highlight desired text)\
+`V` enters Visual Line Mode\
+`Ctrl-v` enters Visual Block Mode
+
+Note: `v motion :w filename` would save the part of the file that has been highlighted in Visual Mode to the specified *filename* (after you press `:`, `:'<'>` will appear).
+
+## Section 5.4: Retrieving Files
+
+`:r filename` will place the contents of *filename* under the cursor
 
 ## Section 5 Summary
+
+1. To execute external shell commands within VIM: `:!cmd`
+
+2. Saving changes:\
+`:w filename` will saves changes of a file with name *filename*\
+`:w` will save changes (use this after it has already been named)
+
+3. Selecting text with Visual modes:
+`v` enters Visual Mode (move cursor to highlight desired text)\
+`V` enters Visual Line Mode\
+`Ctrl-v` enters Visual Block Mode
+
+4. To place contents of *filename* below cursor: `:r filename`
+
+---
