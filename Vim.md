@@ -52,9 +52,9 @@ Section 4.4: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki
 <summary>Section 5: File Navigation - External Commands, Saving/Retrieving Files, and Visual Modes</summary>
 
 Section 5.1: [External Shell Commands](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-51-external-shell-commands)\
-Section 5.2: [Saving a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-52)\
+Section 5.2: [Saving a File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-52-saving-a-file)\
 Section 5.3: [Selecting Text - Visual Modes](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-53)\
-Section 5.4: [Retrieving Files](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-54)\
+Section 5.4: [Retrieving Files](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-54-retrieving-files)\
 [Section 5 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-5-summary)
 
 </details>
