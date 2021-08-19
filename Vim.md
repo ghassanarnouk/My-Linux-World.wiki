@@ -298,7 +298,7 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 `:!cmd` allows the execution of an external shell command, *cmd*, within VIM
 
-Notes: (1) Can include arguments, (2) Finish execution by hitting <Enter>.
+Notes: (1) Can include arguments, (2) Finish execution by hitting \<Enter\>.
 
 ## Section 5.2: Saving a File
 
