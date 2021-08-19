@@ -52,7 +52,7 @@ Section 4.4: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki
 <summary>Section 5: </summary>
 
 Section 5.1: [External Shell Commands](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-51-external-shell-commands)\
-Section 5.2: []()\
+Section 5.2: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-52)\
 Section 5.3: []()\
 Section 5.4: []()\
 [Section 5 Summary]()
