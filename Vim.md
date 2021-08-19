@@ -48,6 +48,17 @@ Section 4.4: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki
 
 </details>
 
+<details>
+<summary>Section 5: </summary>
+
+Section 5.1: []()\
+Section 5.2: []()\
+Section 5.3: []()\
+Section 5.4: []()\
+[Section 5 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -282,3 +293,17 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 `:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change
 
 ---
+
+## Section 5.1: External Shell Commands
+
+`:!cmd` allows the execution of an external shell command, *cmd*, within VIM
+
+Notes: (1) Can include arguments, (2) Finish execution by hitting <Enter>.
+
+## Section 5.2: 
+
+## Section 5.3:
+
+## Section 5.4:
+
+## Section 5 Summary
