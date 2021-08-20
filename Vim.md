@@ -71,7 +71,7 @@ Section 6.4: [Set Option](https://github.com/ghassanarnouk/My-Linux-World/wiki/V
 </details>
 
 <details>
-<summary>Section 7:</summary>
+<summary>Section 7: File Navigation - Getting Help, Finding, and Searching</summary>
 
 Section 7.1: [Getting Help](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-71-getting-help)\
 Section 7.2: [Finding](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-72-finding)\
