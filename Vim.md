@@ -74,7 +74,7 @@ Section 6.4: [Set Option](https://github.com/ghassanarnouk/My-Linux-World/wiki/V
 <summary>Section 7:</summary>
 
 Section 7.1: [Getting Help](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-71-getting-help)\
-Section 7.2: [Finding]()\
+Section 7.2: [Finding](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-72-finding)\
 Section 7.3: [Specific Searching]()\
 Section 7.4: [Repetitive Searching]()\
 [Section 7 Summary]()
