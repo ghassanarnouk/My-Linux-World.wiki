@@ -463,22 +463,22 @@ Recall: ^ moves cursor to beginning of line; $ moves cursor to end of line
 
 ## Section 8.1: Loading Another File
 
-`:next` or `:n` loads another file; `:next filename` if creating a new file
-`:previous` or `:Next` loads a previous file
-`:edit` or `:e` allows the editing of another file (cam specify file name to load or create one)
-`:first` or `:rewind` loads the first file opened
+`:next` or `:n` loads another file; `:next filename` if creating a new file\
+`:previous` or `:Next` loads a previous file\
+`:edit` or `:e` allows the editing of another file (cam specify file name to load or create one)\
+`:first` or `:rewind` loads the first file opened\
 `:last` loads the most recent (last) file opened
 
 Note: to save/"write" current file before loading another one, use "w" before cmd (i.e `:wn` or `:wnext` to save current file and load next)
 
 ## Section 8.2: Loading and Switching Between Buffers
 
-`:bnext` or `:bn` loads another buffer (cannot create new file with this)
-`:bp` loads previous buffer
-`:buffer #` or `:b#` will load the buffer in queue position *#*
-`:bfirst` switches to first buffer
-`:blast` switches to last buffer
-`:badd file` loads *file* into buffer queue without switching to it
+`:bnext` or `:bn` loads another buffer (cannot create new file with this)\
+`:bp` loads previous buffer\
+`:buffer #` or `:b#` will load the buffer in queue position *#*\
+`:bfirst` switches to first buffer\
+`:blast` switches to last buffer\
+`:badd file` loads *file* into buffer queue without switching to it\
 `:ball` loads all buffers by splitting the screen
 
 ## Section 8.3:
