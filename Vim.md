@@ -70,6 +70,16 @@ Section 6.4: [Set Option](https://github.com/ghassanarnouk/My-Linux-World/wiki/V
 
 </details>
 
+<details>
+<summary>Section 7:</summary>
+
+Section 7.1: []()
+Section 7.2: []()
+Section 7.3: []()
+[Section 7 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -368,6 +378,7 @@ Note: `v motion :w filename` would save the part of the file that has been highl
 - `:set ic` ignores case when searching
 - `:set hlsearch` highlights all relevant results when searching
 - `:set incsearch` allows for incremental searching
+- `:set number` lists line numbers
 
 Note: To disable a set option, put "no" in front of the option (ex. `:set nohlsearch` will turn highlighting off)
 
@@ -388,5 +399,54 @@ Note: To disable a set option, put "no" in front of the option (ex. `:set nohlse
 4. To set options: `:set option`
 
 5. To disable options: `:set nooption`
+
+---
+
+## Section 7.1: Getting Help
+
+`:help subject` will pull up information about *subject*
+
+## Section 7.2: Finding
+
+`fx` moves cursor to first instance of *x* on line (right-searching)\
+`Fx` moves cursor to first instance of *x* on line (left-searching)\
+
+Notes: (1) Specify instance # with format `#fx` (i.e. `2fx` will find second instance of x on line), (2) Delete from cursor to character by placing *d* in front of `fx` -> `dfx` (i.e. characters from cursor position to first instance of x will be removed).
+
+## Section 7.3: Specific Searching
+
+Recall: ^ moves cursor to beginning of line; $ moves cursor to end of line
+
+`/^phrase` will only search for instances of *phrase* at the beginning of lines\
+`/phrase$` will only search for instances of *phrase* at the end of lines\
+`/^phrase$` will only search for lines consisting of only *phrase*\
+`^$` will only search for empty lines
+
+## Section 7.4: Repetitive Searching
+
+`//` repeats the previous forward search\
+`??` repeats the previous background search\
+`*` searches for next occurrence of word cursor is on\
+`#` searches for previous occurrence of word cursor is on
+
+## Section 7 Summary
+
+1. To get information on a *subject*: `:help subject`
+
+2. Finding a letter on a line:\
+`fx` moves cursor to first instance of *x* on line (right-searching)\
+`Fx` moves cursor to first instance of *x* on line (left-searching)\
+
+3. To search for words in specific positions on a line:\
+`/^phrase` will only search for instances of *phrase* at the beginning of lines\
+`/phrase$` will only search for instances of *phrase* at the end of lines\
+`/^phrase$` will only search for lines consisting of only *phrase*\
+`^$` will only search for empty lines
+
+4. To repetitively search:\
+`//` repeats the previous forward search\
+`??` repeats the previous background search\
+`*` searches for next occurrence of word cursor is on\
+`#` searches for previous occurrence of word cursor is on
 
 ---
