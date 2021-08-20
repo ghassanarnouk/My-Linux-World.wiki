@@ -59,6 +59,17 @@ Section 5.4: [Retrieving Files](https://github.com/ghassanarnouk/My-Linux-World/
 
 </details>
 
+<details>
+<summary>Section 6: Text Editing - New Lines, Substituting, and Copying</summary>
+
+Section 6.1: [Opening a New Line]()
+Section 6.2: [Substituting]()
+Section 6.3: [Copying Text]()
+Section 6.4: [Set Option]()
+[Section 6 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -333,5 +344,49 @@ Note: `v motion :w filename` would save the part of the file that has been highl
 `Ctrl-v` enters Visual Block Mode
 
 4. To place contents of *filename* below cursor: `:r filename`
+
+---
+
+## Section 6.1: Opening a New Line
+
+`o` opens a line below the cursor and enters Insert Mode\
+`O` opens a line above the cursor and enter Insert Mode
+
+## Section 6.2: Substituting
+
+`s` deletes character cursor is on and switches to Insert Mode\
+`S` deletes entire line and switches to Insert Mode
+
+## Section 6.3: Copying Text
+
+`y` "yanks"/copies text highlight in a visual mode\
+`yy` or `Y` will yank an entire line of text
+
+## Section 6.4: Set Option
+
+`:set option` will adjust VIM settings for the current working file (put command in .vimrc for permanent adjustment), where *option* specifies the change
+- `:set ic` ignores case when searching
+- `:set hlsearch` highlights all relevant results when searching
+- `:set incsearch` allows for incremental searching
+
+Note: To disable a set option, put "no" in front of the option (ex. `:set nohlsearch` will turn highlighting off)
+
+## Section 6 Summary 
+
+1. To insert text into a new line:\
+`o` opens a line below the cursor and enters Insert Mode\
+`O` opens a line above the cursor and enter Insert Mode
+
+2. To substitute text:\
+`s` deletes character cursor is on and switches to Insert Mode\
+`S` deletes entire line and switches to Insert Mode
+
+3. To copy text whilst in a visual mode:\
+`y` "yanks"/copies highlighted text\
+`yy` or `Y` yank an entire line of text
+
+4. To set options: `:set option`
+
+5. To disable options: `:set nooption`
 
 ---
