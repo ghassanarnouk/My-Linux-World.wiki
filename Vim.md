@@ -81,6 +81,15 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 
 </details>
 
+<details>
+<summary>Section 8:</summary>
+
+Section 8.1: []()
+Section 8.2: []()
+Section 8.3: []()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -451,3 +460,5 @@ Recall: ^ moves cursor to beginning of line; $ moves cursor to end of line
 `#` searches for previous occurrence of word cursor is on
 
 ---
+
+## Section 8.1:
