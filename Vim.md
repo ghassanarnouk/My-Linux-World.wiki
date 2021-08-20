@@ -64,7 +64,7 @@ Section 5.4: [Retrieving Files](https://github.com/ghassanarnouk/My-Linux-World/
 
 Section 6.1: [Opening a New Line](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-61-opening-a-new-line)\
 Section 6.2: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-62-substituting)\
-Section 6.3: [Copying Text]()\
+Section 6.3: [Copying Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-63-copying-text)\
 Section 6.4: [Set Option]()\
 [Section 6 Summary]()
 
