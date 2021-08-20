@@ -66,7 +66,7 @@ Section 6.1: [Opening a New Line](https://github.com/ghassanarnouk/My-Linux-Worl
 Section 6.2: [Substituting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-62-substituting)\
 Section 6.3: [Copying Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-63-copying-text)\
 Section 6.4: [Set Option](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-64-set-option)\
-[Section 6 Summary]()
+[Section 6 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-6-summary)
 
 </details>
 
