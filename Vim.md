@@ -77,7 +77,7 @@ Section 7.1: [Getting Help](https://github.com/ghassanarnouk/My-Linux-World/wiki
 Section 7.2: [Finding](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-72-finding)\
 Section 7.3: [Specific Searching](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-73-specific-searching)\
 Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-74-repetitive-searching)\
-[Section 7 Summary]()
+[Section 7 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-7-summary)
 
 </details>
 
@@ -436,7 +436,7 @@ Recall: ^ moves cursor to beginning of line; $ moves cursor to end of line
 
 2. Finding a letter on a line:\
 `fx` moves cursor to first instance of *x* on line (right-searching)\
-`Fx` moves cursor to first instance of *x* on line (left-searching)\
+`Fx` moves cursor to first instance of *x* on line (left-searching)
 
 3. To search for words in specific positions on a line:\
 `/^phrase` will only search for instances of *phrase* at the beginning of lines\
