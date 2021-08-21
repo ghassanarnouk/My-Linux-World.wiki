@@ -86,7 +86,9 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 
 Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81-loading-another-file)\
 Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
-Section 8.3: []()
+Section 8.3: [Splitting Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-83-splitting-screens)\
+Section 8.4: [Buffers Status]()
+
 
 </details>
 
