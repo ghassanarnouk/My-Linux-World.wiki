@@ -504,3 +504,43 @@ The following is a table of possible symbols beside each buffers, representing t
 | # | alternate |
 | + | modified |
 
+Note: "#" indicates it was the last buffer worked on.
+
+## Section 8 Summary
+
+1. To load or switch between files:
+`:next` or `:n` loads another file; `:next filename` if creating a new file\
+`:wnext` or `:wn` loads another file whilst "writing"/saving current one\
+`:previous` or `:Next` loads a previous file\
+`:edit` or `:e` allows the editing of another file (cam specify file name to load or create one)\
+`:first` or `:rewind` loads the first file opened\
+`:last` loads the most recent (last) file opened
+
+2. To load and switch between buffers:
+`:bnext` or `:bn` loads another buffer (cannot create new file with this)\
+`:bp` loads previous buffer\
+`:buffer #` or `:b#` will load the buffer in queue position *#*\
+`:bfirst` switches to first buffer\
+`:blast` switches to last buffer\
+`:badd file` loads *file* into buffer queue without switching to it\
+`:ball` loads all buffers by splitting the screen
+
+3. To split the screen:
+`:split` splits horizontally, loading the **same** file twice\
+`:split filename` splits horizontally, loading the new file, *filename*\
+`:new` splits horizontally and opens a **new** file (or specified file)\
+`:vsplit` or `:vs` splits the screen vertically (loading the same as horizontally)
+
+4. To check all buffers loaded and their statuses: `:buffers`
+
+5. Buffer status list:
+
+| Symbol | Status |
+| --- | --- |
+| - | inactive |
+| h | hidden |
+| % | current |
+| # | alternate |
+| + | modified |
+
+---
