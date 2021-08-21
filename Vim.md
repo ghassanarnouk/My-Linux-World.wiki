@@ -84,8 +84,8 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 <details>
 <summary>Section 8:</summary>
 
-Section 8.1: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81)\
-Section 8.2: []()\
+Section 8.1: []()\
+Section 8.2: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: []()
 
 </details>
