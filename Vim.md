@@ -506,6 +506,15 @@ The following is a table of possible symbols beside each buffers, representing t
 
 Note: "#" indicates it was the last buffer worked on.
 
+## Section 8.5: Moving Between Tabs
+
+`:tabnew` opens a new tab (can specify file name after)\
+`:tabc` closes current tab\
+`:tabn` switches to next tab\
+`:tabp` switches to previous tab\
+`:tabfirst` switches to first tab\
+`:tablast` switches to last tab
+
 ## Section 8 Summary
 
 1. To load or switch between files:
@@ -542,5 +551,13 @@ Note: "#" indicates it was the last buffer worked on.
 | % | current |
 | # | alternate |
 | + | modified |
+
+6. To load files and switch between them in tabs:
+`:tabnew` opens a new tab (can specify file name after)\
+`:tabc` closes current tab\
+`:tabn` switches to next tab\
+`:tabp` switches to previous tab\
+`:tabfirst` switches to first tab\
+`:tablast` switches to last tab
 
 ---
