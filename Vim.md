@@ -16,7 +16,7 @@ Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wi
 <details>
 <summary>Section 2: Text Editing - Deleting, Undoing, and Redoing</summary>
 
-Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-text-editing---deleting-words)\
+Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-deleting-words)\
 Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
 Section 2.3: [Operators and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-23-operators-and-motions)\
 Section 2.4: [Counts and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-24-counts-and-motions)\
