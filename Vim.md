@@ -82,12 +82,13 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 </details>
 
 <details>
-<summary>Section 8: File Movement- Loading Buffers and Splitting Screens</summary>
+<summary>Section 8: File Movement- Loading Buffers, Splitting Screens, and Using Tabs</summary>
 
 Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81-loading-another-file)\
 Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: [Splitting Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-83-splitting-screens)\
 Section 8.4: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-84-buffers-status)\
+Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-85-moving-between-tabs)
 [Section 8 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-8-summary)
 
 </details>
@@ -517,7 +518,7 @@ Note: "#" indicates it was the last buffer worked on.
 
 ## Section 8 Summary
 
-1. To load or switch between files:
+1. To load or switch between files:\
 `:next` or `:n` loads another file; `:next filename` if creating a new file\
 `:wnext` or `:wn` loads another file whilst "writing"/saving current one\
 `:previous` or `:Next` loads a previous file\
@@ -525,7 +526,7 @@ Note: "#" indicates it was the last buffer worked on.
 `:first` or `:rewind` loads the first file opened\
 `:last` loads the most recent (last) file opened
 
-2. To load and switch between buffers:
+2. To load and switch between buffers:\
 `:bnext` or `:bn` loads another buffer (cannot create new file with this)\
 `:bp` loads previous buffer\
 `:buffer #` or `:b#` will load the buffer in queue position *#*\
@@ -552,7 +553,7 @@ Note: "#" indicates it was the last buffer worked on.
 | # | alternate |
 | + | modified |
 
-6. To load files and switch between them in tabs:
+6. To load files and switch between them in tabs:\
 `:tabnew` opens a new tab (can specify file name after)\
 `:tabc` closes current tab\
 `:tabn` switches to next tab\
