@@ -158,11 +158,11 @@ Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragra
 
 ## Section 2.2: Deleting to End of Line
 
-`d$` or `D` deletes from cursor position to End of Line (EOL)
+`d$` or `D` deletes from cursor position to end of line (EOL)
 
 ## Section 2.3: Operators and Motions
 
-`d` is the delete *operator* that is followed by a letter signifying a motion, in order for Vim to know what to delete
+`d` is the delete operator that is followed by a letter signifying a motion, in order for Vim to know what to delete
 
 List of *motions*:\
 `w` - until the start of the next word (first character exclusive)\
@@ -223,7 +223,7 @@ Note: Specifying any other number before a command causes Vim to perform the com
 
 6. To undo/redo:\
 `u` undoes last change\
-`U` undoes all changes on line\
+`U` undoes all changes on a line\
 `Ctrl-r` redoes last change:
 
 ---
