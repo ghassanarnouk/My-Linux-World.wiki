@@ -545,13 +545,13 @@ Note: "#" indicates it was the last buffer worked on.
 
 5. Buffer status list:
 
-| Symbol | Status |
-| --- | --- |
-| - | inactive |
-| h | hidden |
-| % | current |
-| # | alternate |
-| + | modified |
+           | Symbol | Status |
+           | --- | --- |
+           | - | inactive |
+           | h | hidden |
+           | % | current |
+           | # | alternate |
+           | + | modified |
 
 6. To load files and switch between them in tabs:\
 `:tabnew` opens a new tab (can specify file name after)\
