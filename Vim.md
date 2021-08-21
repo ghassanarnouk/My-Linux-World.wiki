@@ -93,6 +93,18 @@ Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-Wor
 
 </details>
 
+<details>
+
+<summary>Section 9:</summary>
+
+Section 9.1: []()
+Section 9.2: []()
+Section 9.3: []()
+Section 9.4: []()
+[Section 9 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -562,3 +574,5 @@ Note: "#" indicates it was the last buffer worked on.
 `:tablast` switches to last tab
 
 ---
+
+## Section 9.1: 
