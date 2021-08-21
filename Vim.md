@@ -97,10 +97,10 @@ Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-Wor
 
 <summary>Section 9:</summary>
 
-Section 9.1: []()
-Section 9.2: []()
-Section 9.3: []()
-Section 9.4: []()
+Section 9.1: []()\
+Section 9.2: []()\
+Section 9.3: []()\
+Section 9.4: []()\
 [Section 9 Summary]()
 
 </details>
