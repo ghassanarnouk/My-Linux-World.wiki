@@ -88,7 +88,7 @@ Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-Wo
 Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: [Splitting Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-83-splitting-screens)\
 Section 8.4: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-84-buffers-status)\
-Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-85-moving-between-tabs)
+Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-85-moving-between-tabs)\
 [Section 8 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-8-summary)
 
 </details>
@@ -422,7 +422,7 @@ Note: To disable a set option, put "no" in front of the option (ex. `:set nohlse
 ## Section 7.2: Finding
 
 `fx` moves cursor to first instance of *x* on line (right-searching)\
-`Fx` moves cursor to first instance of *x* on line (left-searching)\
+`Fx` moves cursor to first instance of *x* on line (left-searching)
 
 Notes: (1) Specify instance # with format `#fx` (i.e. `2fx` will find second instance of x on line), (2) Delete from cursor to character by placing *d* in front of `fx` -> `dfx` (i.e. characters from cursor position to first instance of x will be removed).
 
@@ -535,7 +535,7 @@ Note: "#" indicates it was the last buffer worked on.
 `:badd file` loads *file* into buffer queue without switching to it\
 `:ball` loads all buffers by splitting the screen
 
-3. To split the screen:
+3. To split the screen:\
 `:split` splits horizontally, loading the **same** file twice\
 `:split filename` splits horizontally, loading the new file, *filename*\
 `:new` splits horizontally and opens a **new** file (or specified file)\
