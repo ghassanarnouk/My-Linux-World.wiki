@@ -17,7 +17,7 @@ Section 1.5: [Editing a File](https://github.com/ghassanarnouk/My-Linux-World/wi
 <summary>Section 2: Text Editing - Deleting, Undoing, and Redoing</summary>
 
 Section 2.1: [Deleting Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-21-deleting-words)\
-Section 2.2: [Deleting to EOL](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-eol)\
+Section 2.2: [Deleting to End of Line](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-22-deleting-to-end-of-line)\
 Section 2.3: [Operators and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-23-operators-and-motions)\
 Section 2.4: [Counts and Motions](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-24-counts-and-motions)\
 Section 2.5: [Counts and Operators](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-25-counts-and-operators)\
@@ -154,15 +154,15 @@ Note: Pressing `<ESC>` will place you in Normal mode or will cancel an unwanted 
 `diw` deletes only the word (ignores cursor position)\
 `daw` deletes the word and a space so the next word replaces it (ignores cursor position)
 
-Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragraph will be deleted, respectively.
+Note: Replacing `w` for `s` and `p` works the same, except a sentence or paragraph will be deleted, respectively (only works for last two).
 
-## Section 2.2: Deleting to EOL
+## Section 2.2: Deleting to End of Line
 
-`d$` deletes from cursor position to EOL
+`d$` or `D` deletes from cursor position to End of Line (EOL)
 
 ## Section 2.3: Operators and Motions
 
-`d` is the delete *operator* that is followed by a letter signifying a motion, in order for VIM to know what to delete
+`d` is the delete *operator* that is followed by a letter signifying a motion, in order for Vim to know what to delete
 
 List of *motions*:\
 `w` - until the start of the next word (first character exclusive)\
@@ -183,7 +183,7 @@ Note: Using these motions in Normal Mode will move cursor as specified.
 
 `d # motion` will delete according to the motion, # times
 
-Note: Specifying any other number before a command causes VIM to perform the command the specified amount of times.
+Note: Specifying any other number before a command causes Vim to perform the command the specified amount of times.
 
 ## Section 2.6: Deleting Lines
 
@@ -330,7 +330,7 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 
 ## Section 5.1: External Shell Commands
 
-`:!cmd` allows the execution of an external shell command, *cmd*, within VIM
+`:!cmd` allows the execution of an external shell command, *cmd*, within Vim
 
 Notes: (1) Can include arguments, (2) Finish execution by hitting \<Enter\>.
 
@@ -355,7 +355,7 @@ Note: `v motion :w filename` would save the part of the file that has been highl
 
 ## Section 5 Summary
 
-1. To execute external shell commands within VIM: `:!cmd`
+1. To execute external shell commands within Vim: `:!cmd`
 
 2. Saving changes:\
 `:w filename` will saves changes of a file with name *filename*\
@@ -387,7 +387,7 @@ Note: `v motion :w filename` would save the part of the file that has been highl
 
 ## Section 6.4: Set Option
 
-`:set option` will adjust VIM settings for the current working file (put command in .vimrc for permanent adjustment), where *option* specifies the change
+`:set option` will adjust Vim settings for the current working file (put command in .vimrc for permanent adjustment), where *option* specifies the change
 - `:set ic` ignores case when searching
 - `:set hlsearch` highlights all relevant results when searching
 - `:set incsearch` allows for incremental searching
