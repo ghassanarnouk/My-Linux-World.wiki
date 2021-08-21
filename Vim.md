@@ -84,8 +84,8 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 <details>
 <summary>Section 8:</summary>
 
-Section 8.1: []()\
-Section 8.2: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
+Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81-loading-another-file)\
+Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: []()
 
 </details>
@@ -481,4 +481,24 @@ Note: to save/"write" current file before loading another one, use "w" before cm
 `:badd file` loads *file* into buffer queue without switching to it\
 `:ball` loads all buffers by splitting the screen
 
-## Section 8.3:
+## Section 8.3: Splitting Screens
+
+`:split` splits horizontally, loading the **same** file twice\
+`:split filename` splits horizontally, loading the new file, *filename*\
+`:new` splits horizontally and opens a **new** file (or specified file)\
+`:vsplit` or `:vs` splits the screen vertically (loading the same as horizontally)
+
+## Section 8.4: Buffers Status
+
+`:buffers` shows list of loaded buffers
+
+The following is a table of possible symbols beside each buffers, representing their status:
+
+| Symbol | Status |
+| --- | --- |
+| - | inactive |
+| h | hidden |
+| % | current |
+| # | alternate |
+| + | modified |
+
