@@ -87,8 +87,8 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81-loading-another-file)\
 Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: [Splitting Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-83-splitting-screens)\
-Section 8.4: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-84-buffers-status)\
-Section 8.5: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-85-moving-between-tabs)\
+Section 8.4: []()
+Section 8.5: [[()
 [Section 8 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-8-summary)
 
 </details>
@@ -503,7 +503,15 @@ Note: to save/"write" current file before loading another one, use "w" before cm
 `:new` splits horizontally and opens a **new** file (or specified file)\
 `:vsplit` or `:vs` splits the screen vertically (loading the same as horizontally)
 
-## Section 8.4: Buffers Status
+## Section 8.4: Moving Between Split Screens
+
+`Ctrl-Ww` moves cursor between windows
+`Ctrl-Wk` moves cursor up a window
+`Ctrl-Wj` moves cursor down a window
+`Ctrl-Wh` moves cursor **FILL IN**
+`Ctrl-Wl` moves cursor **FILL IN**
+
+## Section 8.5: Buffers Status
 
 `:buffers` shows list of loaded buffers
 
@@ -518,15 +526,6 @@ The following is a table of possible symbols beside each buffers, representing t
 | + | modified |
 
 Note: "#" indicates it was the last buffer worked on.
-
-## Section 8.5: Moving Between Tabs
-
-`:tabnew` opens a new tab (can specify file name after)\
-`:tabc` closes current tab\
-`:tabn` switches to next tab\
-`:tabp` switches to previous tab\
-`:tabfirst` switches to first tab\
-`:tablast` switches to last tab
 
 ## Section 8 Summary
 
@@ -555,7 +554,11 @@ Note: "#" indicates it was the last buffer worked on.
 
 4. To check all buffers loaded and their statuses: `:buffers`
 
-5. Buffer status list:
+5. To move cursor between windows:
+
+**FILL IN**
+
+6. Buffer status list:
 
 | Symbol | Status |
 | --- | --- |
@@ -565,14 +568,13 @@ Note: "#" indicates it was the last buffer worked on.
 | # | alternate |
 | + | modified |
 
-6. To load files and switch between them in tabs:\
+---
+
+## Section 9.1: Moving Between Tabs
+
 `:tabnew` opens a new tab (can specify file name after)\
 `:tabc` closes current tab\
 `:tabn` switches to next tab\
 `:tabp` switches to previous tab\
 `:tabfirst` switches to first tab\
 `:tablast` switches to last tab
-
----
-
-## Section 9.1: 
