@@ -576,8 +576,8 @@ Note: "#" indicates it was the last buffer worked on.
 ## Section 9.1: Specific Screen Splitting
 
 `# split +cmd file` is the general format for splitting screens\
-- # represents the number of lines to show of *file*\
-- cmd represents the initial command to execute upon opening *file*\
+- # represents the number of lines to show of *file*
+- cmd represents the initial command to execute upon opening *file*
 - file represents the name of the file to open
 
 ## Section 9.2: Adjusting Window Size
