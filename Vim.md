@@ -97,9 +97,9 @@ Section 8.5: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wi
 
 <summary>Section 9:</summary>
 
-Section 9.1: [Specific Screen Splitting]()\
-Section 9.2: [Moving Between Tabs]()\
-Section 9.3: []()\
+Section 9.1: [Specific Screen Splitting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-91-specific-screen-splitting)\
+Section 9.2: [Adjusting Window Size]()\
+Section 9.3: [Moving Between Tabs]()\
 Section 9.4: []()\
 [Section 9 Summary]()
 
@@ -571,7 +571,13 @@ Note: "#" indicates it was the last buffer worked on.
 
 ## Section 9.1: Specific Screen Splitting
 
-## Section 9.2: Moving Between Tabs
+
+
+## Section 9.2: Adjusting Window Size
+
+
+
+## Section 9.3: Moving Between Tabs
 
 `:tabnew` opens a new tab (can specify file name after)\
 `:tabc` closes current tab\
@@ -580,4 +586,3 @@ Note: "#" indicates it was the last buffer worked on.
 `:tabfirst` switches to first tab\
 `:tablast` switches to last tab
 
-## Section 9.3:
