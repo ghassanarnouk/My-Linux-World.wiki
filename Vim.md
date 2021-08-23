@@ -87,7 +87,7 @@ Section 7.4: [Repetitive Searching](https://github.com/ghassanarnouk/My-Linux-Wo
 Section 8.1: [Loading Another File](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-81-loading-another-file)\
 Section 8.2: [Loading and Switching Between Buffers](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-82-loading-and-switching-between-buffers)\
 Section 8.3: [Splitting Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-83-splitting-screens)\
-Section 8.4\*: [Moving Between Split Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-84-moving-between-split-screens)\
+Section 8.4: [Moving Between Split Screens](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-84-moving-between-split-screens)\
 Section 8.5: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-85-buffers-status)\
 [Section 8 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-8-summary)
 
@@ -508,8 +508,8 @@ Note: to save/"write" current file before loading another one, use "w" before cm
 `Ctrl-Ww` moves cursor between windows
 `Ctrl-Wk` moves cursor up a window
 `Ctrl-Wj` moves cursor down a window
-`Ctrl-Wh` moves cursor **FILL IN**
-`Ctrl-Wl` moves cursor **FILL IN**
+`Ctrl-Wh` moves cursor to the right window
+`Ctrl-Wl` moves cursor to the left window
 
 ## Section 8.5: Buffers Status
 
@@ -554,8 +554,12 @@ Note: "#" indicates it was the last buffer worked on.
 
 4. To check all buffers loaded and their statuses: `:buffers`
 
-5. To navigate between split windows:
-**FILL IN**
+5. To navigate between split windows:\
+`Ctrl-Ww` moves cursor between windows\
+`Ctrl-Wk` moves cursor up a window\
+`Ctrl-Wj` moves cursor down a window\
+`Ctrl-Wh` moves cursor to the right window\
+`Ctrl-Wl` moves cursor to the left window
 
 6. Buffer status list:
 
@@ -571,11 +575,16 @@ Note: "#" indicates it was the last buffer worked on.
 
 ## Section 9.1: Specific Screen Splitting
 
-
+`# split +cmd file` is the general format for splitting screens\
+- # represents the number of lines to show of *file*\
+- cmd represents the initial command to execute upon opening *file*\
+- file represents the name of the file to open
 
 ## Section 9.2: Adjusting Window Size
 
-
+`#Ctrl-W+` increases window size by #\
+`#Ctrl-W-` decreases window size by #\
+`Ctrl-W=` makes all windows the same size
 
 ## Section 9.3: Moving Between Tabs
 
