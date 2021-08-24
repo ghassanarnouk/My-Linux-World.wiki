@@ -100,7 +100,7 @@ Section 8.5: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wi
 Section 9.1: [Specific Screen Splitting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-91-specific-screen-splitting)\
 Section 9.2: [Adjusting Window Size](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-92-adjusting-window-size)\
 Section 9.3: [Moving Between Tabs](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-93-moving-between-tabs)\
-Section 9.4: []()\
+Section 9.4: [](File Navigation Using the Command Line)\
 [Section 9 Summary]()
 
 </details>
@@ -595,3 +595,33 @@ Note: "#" indicates it was the last buffer worked on.
 `:tabfirst` switches to first tab\
 `:tablast` switches to last tab
 
+## Section 9.4: File Navigation Using the Command Line
+
+`:0` jumps to start of file\
+`:#` jumps to line # indicated\
+`:$` jumps to end of file
+
+## Section 9 Summary
+
+1. To split the screen, use the format: `# split +cmd file`
+- \# represents the number of lines to show of *file*
+- cmd represents the initial command to execute upon opening *file*
+- file represents the name of the file to open
+
+2. To adjust window sizes of split files:\
+`#Ctrl-W+` increases window size by #\
+`#Ctrl-W-` decreases window size by #\
+`Ctrl-W=` makes all windows the same size
+
+3. To open and move between tabs:\
+`:tabnew` opens a new tab (can specify file name after)\
+`:tabc` closes current tab\
+`:tabn` switches to next tab\
+`:tabp` switches to previous tab\
+`:tabfirst` switches to first tab\
+`:tablast` switches to last tab
+
+4. To navigate through the file using the command line:\
+`:0` jumps to start of file\
+`:#` jumps to line # indicated\
+`:$` jumps to end of file
