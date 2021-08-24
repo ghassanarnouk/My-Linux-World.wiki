@@ -98,7 +98,7 @@ Section 8.5: [Buffers Status](https://github.com/ghassanarnouk/My-Linux-World/wi
 <summary>Section 9:</summary>
 
 Section 9.1: [Specific Screen Splitting](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-91-specific-screen-splitting)\
-Section 9.2: [Adjusting Window Size]()\
+Section 9.2: [Adjusting Window Size](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-92-adjusting-window-size)\
 Section 9.3: [Moving Between Tabs]()\
 Section 9.4: []()\
 [Section 9 Summary]()
