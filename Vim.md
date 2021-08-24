@@ -505,10 +505,10 @@ Note: to save/"write" current file before loading another one, use "w" before cm
 
 ## Section 8.4: Moving Between Split Screens
 
-`Ctrl-Ww` moves cursor between windows
-`Ctrl-Wk` moves cursor up a window
-`Ctrl-Wj` moves cursor down a window
-`Ctrl-Wh` moves cursor to the right window
+`Ctrl-Ww` moves cursor between windows\
+`Ctrl-Wk` moves cursor up a window\
+`Ctrl-Wj` moves cursor down a window\
+`Ctrl-Wh` moves cursor to the right window\
 `Ctrl-Wl` moves cursor to the left window
 
 ## Section 8.5: Buffers Status
@@ -575,8 +575,8 @@ Note: "#" indicates it was the last buffer worked on.
 
 ## Section 9.1: Specific Screen Splitting
 
-`# split +cmd file` is the general format for splitting screens\
-- # represents the number of lines to show of *file*
+`# split +cmd file` is the general format for splitting screens
+- \# represents the number of lines to show of *file*
 - cmd represents the initial command to execute upon opening *file*
 - file represents the name of the file to open
 
