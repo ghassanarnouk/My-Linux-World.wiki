@@ -109,10 +109,10 @@ Section 9.4: [File Navigation Using the Command Line](https://github.com/ghassan
 
 <summary>Section 10: </summary>
 
-Section 10.1: []()
-Section 10.2: []()
-Section 10.3: []()
-Section 10.4: []()
+Section 10.1: [](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-101-editing-highlighted-text)\
+Section 10.2: []()\
+Section 10.3: []()\
+Section 10.4: []()\
 [Section 10 Summary]()
 
 </details>
