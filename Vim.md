@@ -105,6 +105,18 @@ Section 9.4: [File Navigation Using the Command Line](https://github.com/ghassan
 
 </details>
 
+<details>
+
+<summary>Section 10: </summary>
+
+Section 10.1: []()
+Section 10.2: []()
+Section 10.3: []()
+Section 10.4: []()
+[Section 10 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -484,7 +496,7 @@ Recall: ^ moves cursor to beginning of line; $ moves cursor to end of line
 `:first` or `:rewind` loads the first file opened\
 `:last` loads the most recent (last) file opened
 
-Note: to save/"write" current file before loading another one, use "w" before cmd (i.e `:wn` or `:wnext` to save current file and load next)
+Note: to save/"write" current file before loading another one, use "w" before cmd (i.e `:wn` or `:wnext` to save current file and load next).
 
 ## Section 8.2: Loading and Switching Between Buffers
 
@@ -625,3 +637,47 @@ Note: "#" indicates it was the last buffer worked on.
 `:0` jumps to start of file\
 `:#` jumps to line # indicated\
 `:$` jumps to end of file
+
+---
+
+## Section 10.1: Editing Highlighted Text
+
+`d` deletes text\
+`c` deletes text and enters Insert Mode\
+`J` joins highlighted text\
+`K` shows man page for highlighted text (if one exists)\
+`>` indents all highlighted lines once\
+`<` reverse indents all highlighted lines once
+
+## Section 10.2: Visual Block Mode Hacks
+
+`A` places you in Insert Mode at end of highlighted block, and applies your inserted text to all highlighted lines\
+`$` highlights to end of every already partially-highlighted line
+
+## Section 10.3: Highlighting Code 
+
+Entering Visual Mode with your cursor on a curly brace and then entering `i}` will highlight all text between the curly braces
+
+## Section 10.4: Sorting Lists
+
+`!sort` will sort a highlighted list according to the function of the external command
+
+## Section 10 Summary
+
+1. On highlighted text:\
+`d` deletes text\
+`c` deletes text and enters Insert Mode\
+`J` joins highlighted text\
+`K` shows man page for highlighted text (if one exists)\
+`>` indents all highlighted lines once\
+`<` reverse indents all highlighted lines once
+
+2. To add same text to multiple lines: Visual Block `A`
+
+3. To highlight to end of all partially-highlighted lines: Visual Block `$`
+
+4. To highlight code within curly braces: enter Visual Mode on one curly brace, then `i}`
+
+5. To sort a highlighted list: `!sort`
+
+---
