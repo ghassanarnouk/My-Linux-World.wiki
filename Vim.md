@@ -107,13 +107,13 @@ Section 9.4: [File Navigation Using the Command Line](https://github.com/ghassan
 
 <details>
 
-<summary>Section 10: </summary>
+<summary>Section 10: Text Editing - Editing Highlighted Text, Editing Highlighted Blocks, and Sorting Lists</summary>
 
 Section 10.1: [Editing Highlighted Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-101-editing-highlighted-text)\
 Section 10.2: [Visual Block Mode Hacks](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-102-visual-block-mode-hacks)\
 Section 10.3: [Highlighting Code](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-103-highlighting-code)\
 Section 10.4: [Sorting Lists](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-104-sorting-lists)\
-[Section 10 Summary]()
+[Section 10 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-10-summary)
 
 </details>
 
