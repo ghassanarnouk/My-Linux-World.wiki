@@ -656,7 +656,7 @@ Note: "#" indicates it was the last buffer worked on.
 
 ## Section 10.3: Highlighting Code 
 
-Entering Visual Mode with your cursor on a curly brace and then entering `i}` will highlight all text between the curly braces
+`v` with cursor on curly brace, then `i}` highlights all code between curly braces
 
 ## Section 10.4: Sorting Lists
 
@@ -676,7 +676,7 @@ Entering Visual Mode with your cursor on a curly brace and then entering `i}` wi
 
 3. To highlight to end of all partially-highlighted lines: Visual Block `$`
 
-4. To highlight code within curly braces: enter Visual Mode on one curly brace, then `i}`
+4. To highlight code within curly braces: `v`, then `i}`
 
 5. To sort a highlighted list: `!sort`
 
