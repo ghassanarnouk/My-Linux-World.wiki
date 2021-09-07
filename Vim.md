@@ -121,7 +121,7 @@ Section 10.4: [Sorting Lists](https://github.com/ghassanarnouk/My-Linux-World/wi
 
 <summary>Section 11:</summary>
 
-Section 11.1: [Centering Text]()\
+Section 11.1: [Centering Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-111-centering-text)\
 Section 11.2: [Justifying Text]()
 
 </details>
