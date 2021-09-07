@@ -695,7 +695,7 @@ Note: "#" indicates it was the last buffer worked on.
 
 `:range center width` will center specified text on line(s)
 - where `range` is a range of numbers in format: #,#
-- where width is the width of the document (default: 80 characters)
+- where `width` is the width of the document (default: 80 characters)
 
 ## Section 11.2: Justifying Text
 
