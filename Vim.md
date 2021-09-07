@@ -702,5 +702,5 @@ Note: "#" indicates it was the last buffer worked on.
 `:range right width` will right justify text\
 `:range left margin` will left justify text (default: 0 or left margin)
 
-Notes: (1) Right justifying uses width like centering does, but left justifying allows specification only of how far the text is from the left margin (i.e. `:1,3 left 5` places lines 1-3 5 spaces from left margin of document), (2) `range` can be replaced by `%` to specify all text in file.
+Notes: (1) Right justifying uses width like centering does, but left justifying allows specification only of how far the text is from the left margin (i.e. `:1,3 left 5` places lines 1-3 five spaces from left margin of document), (2) `range` can be replaced by `%` to specify all text in file.
 
