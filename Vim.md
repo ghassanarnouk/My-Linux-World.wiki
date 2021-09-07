@@ -117,6 +117,15 @@ Section 10.4: [Sorting Lists](https://github.com/ghassanarnouk/My-Linux-World/wi
 
 </details>
 
+<details>
+
+<summary>Section 11:</summary>
+
+Section 11.1: [Centering Text]()\
+Section 11.2: [Justifying Text]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -681,3 +690,17 @@ Note: "#" indicates it was the last buffer worked on.
 5. To sort a highlighted list: `!sort`
 
 ---
+
+## Section 11.1: Centering Text
+
+`:range center width` will center specified text on line(s)
+- where `range` is a range of numbers in format: #,#
+- where width is the width of the document (default: 80 characters)
+
+## Section 11.2: Justifying Text
+
+`:range right width` will right justify text\
+`:range left margin` will left justify text (default: 0 or left margin)
+
+Notes: (1) Right justifying uses width like centering does, but left justifying allows specification only of how far the text is from the left margin (i.e. `:1,3 left 5` places lines 1-3 5 spaces from left margin of document), (2) `range` can be replaced by `%` to specify all text in file.
+
