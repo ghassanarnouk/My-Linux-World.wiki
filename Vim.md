@@ -128,13 +128,13 @@ Section 11.2: [Justifying Text](https://github.com/ghassanarnouk/My-Linux-World/
 
 <details>
 
-<summary>Section 12</summary>
+<summary>Section 12: Text Manipulation - Displaying Specific Lines with Command `:print`</summary>
 
 Section 12.1: [Displaying a Line](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-121-displaying-a-line)\
 Section 12.2: [Displaying Specific Lines](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-122-displaying-specific-lines)\
 Section 12.3: [Displaying Lines with Specific Words](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-123-displaying-lines-with-specific-words)\
 Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-124-displaying-highlighted-text)\
-[Section 12 Summary]()
+[Section 12 Summary](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-12-summary)
 
 </details>
 
