@@ -126,6 +126,18 @@ Section 11.2: [Justifying Text](https://github.com/ghassanarnouk/My-Linux-World/
 
 </details>
 
+<details>
+
+<summary>Section 12</summary>
+
+Section 12.1: []()
+Section 12.2: []()
+Section 12.3: []()
+Section 12.4: []()
+[Section 12 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -703,4 +715,44 @@ Note: "#" indicates it was the last buffer worked on.
 `:range left margin` will left justify text (default: 0 or left margin)
 
 Notes: (1) Right justifying uses width like centering does, but left justifying allows specification only of how far the text is from the left margin (i.e. `:1,3 left 5` places lines 1-3 five spaces from left margin of document), (2) `range` can be replaced by `%` to specify all text in file.
+
+**IN PROGRESS**
+
+---
+
+## Section 12.1: Displaying a Line
+
+`:print` is a command that prints line(s) at bottom of screen (default: prints line cursor is on)
+
+## Section 12.2: Displaying Specific Lines
+
+`:# print` prints out specific line #\
+`:1,2 print` prints out lines 1-2 (a range of lines)
+
+Note: Instead of a specific line # or range, can execute `:% print`, where % represents all text in the file.
+
+## Section 12.3: Displaying Lines with Specific Words
+
+`:/word/print` displays first line found with *word* in it\
+`:#/word/print` displays line after # found with *word* in it
+
+## Section 12.4: Displaying Highlighted Text
+
+`v motion :print` displays all highlighted lines at bottom of screen
+
+## Section 12 Summary
+
+1. To display line at bottom of screen: `:print`
+
+2. To display specific line #: `:# print`
+
+3. To display a range of specific lines: `:1,2 print`
+
+4. To display a line with a specific word in it: `:/word/print`
+
+5. To display a line with a specific word in it, after line #: `:#/word/print`
+
+6. To display highlighted lines: `v motion :print`
+
+---
 
