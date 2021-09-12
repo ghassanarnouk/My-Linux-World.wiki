@@ -716,7 +716,21 @@ Note: "#" indicates it was the last buffer worked on.
 
 Notes: (1) Right justifying uses width like centering does, but left justifying allows specification only of how far the text is from the left margin (i.e. `:1,3 left 5` places lines 1-3 five spaces from left margin of document), (2) `range` can be replaced by `%` to specify all text in file.
 
-**IN PROGRESS**
+## Section 11.3: General Autocompletion
+
+`ctrl-P` or `ctrl-N` performs non-specific autocompletion whilst in Insert Mode
+
+## Section 11.4: Specific Autocompletion
+
+`ctrl-x` enters ctrl-X sub-mode, allowing further specification of autocompletion using the following:
+- `ctrl-d` for macro definitions
+- `ctrl-f` for filenames
+- `ctrl-k` for dictionaries
+- `ctrl-i` for current files
+- `ctrl-l` for lines
+- `ctrl-]` for tags
+- `ctrl-P` for previous match(es)
+- `ctrl-N` for next match(es)
 
 ---
 
