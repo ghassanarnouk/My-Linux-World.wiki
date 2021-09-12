@@ -119,10 +119,13 @@ Section 10.4: [Sorting Lists](https://github.com/ghassanarnouk/My-Linux-World/wi
 
 <details>
 
-<summary>Section 11: [In Progess]</summary>
+<summary>Section 11: </summary>
 
 Section 11.1: [Centering Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-111-centering-text)\
 Section 11.2: [Justifying Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-112-justifying-text)
+Section 11.3: []()
+Section 11.4: []()
+[Section 11 Summary]()
 
 </details>
 
@@ -722,7 +725,27 @@ Notes: (1) Right justifying uses width like centering does, but left justifying 
 
 ## Section 11.4: Specific Autocompletion
 
-`ctrl-x` enters ctrl-X sub-mode, allowing further specification of autocompletion using the following:
+`ctrl-x` enters Ctrl-x Sub-mode, allowing further specification of autocompletion using the following:
+- `ctrl-d` for macro definitions
+- `ctrl-f` for filenames
+- `ctrl-k` for dictionaries
+- `ctrl-i` for current files
+- `ctrl-l` for lines
+- `ctrl-]` for tags
+- `ctrl-P` for previous match(es)
+- `ctrl-N` for next match(es)
+
+## Section 11 Summary
+
+1. To center text: `:range center width`
+
+2. To justify text:\
+`:range right width` will right justifies\
+`:range left margin` will left justifies (default: 0 or left margin)
+
+3. To generally autocomplete: `ctrl-N` or `ctrl-P`
+
+4. To specifically autocomplete, enter `ctrl-x`, then:
 - `ctrl-d` for macro definitions
 - `ctrl-f` for filenames
 - `ctrl-k` for dictionaries
