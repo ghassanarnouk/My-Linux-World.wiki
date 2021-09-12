@@ -122,9 +122,9 @@ Section 10.4: [Sorting Lists](https://github.com/ghassanarnouk/My-Linux-World/wi
 <summary>Section 11: </summary>
 
 Section 11.1: [Centering Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-111-centering-text)\
-Section 11.2: [Justifying Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-112-justifying-text)
+Section 11.2: [Justifying Text](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-112-justifying-text)\
 Section 11.3: [General Autocompletion](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-113-general-autocompletion)\
-Section 11.4: [Specific Autocompletion](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-113-specific-autocompletion)\
+Section 11.4: [Specific Autocompletion](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-114-specific-autocompletion)\
 [Section 11 Summary]()
 
 </details>
