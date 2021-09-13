@@ -145,7 +145,7 @@ Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-
 
 <summary>Section 13: </summary>
 
-Section 13.1: []()\
+Section 13.1: [Number Incrementation](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-131-number-incrementation)\
 Section 13.2: []()\
 Section 13.3: []()\
 Section 13.4: []()\
