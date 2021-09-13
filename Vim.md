@@ -143,7 +143,7 @@ Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-
 
 <details>
 
-<summary>Section 13: </summary>
+<summary>Section 13: Text Editing - Incrementation, Changing Case, and Spelling Correction</summary>
 
 Section 13.1: [Number Incrementation](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-131-number-incrementation)\
 Section 13.2: [Case Changing](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-132-case-changing)\
