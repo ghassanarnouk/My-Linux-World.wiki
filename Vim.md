@@ -146,8 +146,8 @@ Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-
 <summary>Section 13: </summary>
 
 Section 13.1: [Number Incrementation](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-131-number-incrementation)\
-Section 13.2: []()\
-Section 13.3: []()\
+Section 13.2: [Case Changing](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-132-case-changing)\
+Section 13.3: [Spelling Correction](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim#section-133-spelling-correction)\
 Section 13.4: []()\
 [Section 13 Summary]()
 
