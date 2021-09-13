@@ -141,6 +141,18 @@ Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-
 
 </details>
 
+<details>
+
+<summary>Section 13: </summary>
+
+Section 13.1: []()
+Section 13.2: []()
+Section 13.3: []()
+Section 13.4: []()
+[Section 13 Summary]()
+
+</details>
+
 ## Section 1.1: Moving The Cursor
 
 To move the cursor, press the `h`,`j`,`k`,`l` keys as indicated.
@@ -345,7 +357,8 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 `:s/old/new/g` substitutes all occurrences of *old* for *new* in line (g ~ "globally")\
 `:#,#s/old/new/g` substitutes all occurrences of *old* for *new* between lines # to # (first number, second number)\
 `:%s/old/new/g` substitutes all occurrences of *old* for *new* in document\
-`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change
+`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change\
+`v motion :s/old/new` substitutes all occurrences of *old* for *new* within highlighted text
 
 ## Section 4 Summary
 
@@ -372,7 +385,8 @@ Note: First two search operators will enter Command Line Mode, but use all of th
 `:s/old/new/g` substitutes all occurrences of *old* for *new* in line (g ~ "globally")\
 `:#,#s/old/new/g` substitutes all occurrences of *old* for *new* between lines # to # (first number, second number)\
 `:%s/old/new/g` substitutes all occurrences of *old* for *new* in document\
-`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change
+`:%s/old/new/gc` substitutes all occurrences of *old* for *new* in document and prompts before each change\
+`v motion :s/old/new` substitutes all occurrences of *old* for *new* within highlighted text
 
 ---
 
@@ -792,4 +806,25 @@ Note: Instead of a specific line # or range, can execute `:% print`, where % rep
 6. To display highlighted lines: `v motion :print`
 
 ---
+
+Section 13.1: Number Incrementation
+
+`ctrl-A` increments numbers\
+`ctrl-X` decrements numbers
+
+Section 13.2: Case Changing
+
+`~` changes case of letter (hold '~' down to continue changing following letters)
+`v motion ~` changes case of all selected text
+
+Section 13.3: Spelling Correction
+
+`z=` will open list of options to correct misspelled word (usually it is the first option)
+`1z=` will automatically correct the misspelt word to the first option
+
+Section 13.4: Repeating Last Command
+
+`.` repeats last command
+
+Section 13 Summary
 
