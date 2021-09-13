@@ -841,3 +841,7 @@ Note: Instead of a specific line # or range, can execute `:% print`, where % rep
 6. To automatically correct a misspelled word to the first option in the list: `1z=`
 
 7. To repeat last command: `.`
+
+---
+
+
