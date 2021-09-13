@@ -145,10 +145,10 @@ Section 12.4: [Displaying Highlighted Text](https://github.com/ghassanarnouk/My-
 
 <summary>Section 13: </summary>
 
-Section 13.1: []()
-Section 13.2: []()
-Section 13.3: []()
-Section 13.4: []()
+Section 13.1: []()\
+Section 13.2: []()\
+Section 13.3: []()\
+Section 13.4: []()\
 [Section 13 Summary]()
 
 </details>
@@ -807,24 +807,37 @@ Note: Instead of a specific line # or range, can execute `:% print`, where % rep
 
 ---
 
-Section 13.1: Number Incrementation
+## Section 13.1: Number Incrementation
 
 `ctrl-A` increments numbers\
 `ctrl-X` decrements numbers
 
-Section 13.2: Case Changing
+## Section 13.2: Case Changing
 
 `~` changes case of letter (hold '~' down to continue changing following letters)
 `v motion ~` changes case of all selected text
 
-Section 13.3: Spelling Correction
+## Section 13.3: Spelling Correction
 
 `z=` will open list of options to correct misspelled word (usually it is the first option)
 `1z=` will automatically correct the misspelt word to the first option
 
-Section 13.4: Repeating Last Command
+## Section 13.4: Repeating Last Command
 
 `.` repeats last command
 
-Section 13 Summary
+## Section 13 Summary
 
+1. To increment numbers: `ctrl-A`
+
+2. To decrement numbers: `ctrl-X`
+
+3. To change case of letters (hold for continuous motion across entire line): `~`
+
+4. To change case of highlighted text: `v motion ~`
+
+5. To find the correct spelling of a word: `z=`
+
+6. To automatically correct a misspelled word to the first option in the list: `1z=`
+
+7. To repeat last command: `.`
