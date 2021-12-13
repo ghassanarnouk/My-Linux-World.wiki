@@ -1,5 +1,5 @@
 # Table of Contents
 
 Text Editor: [Vim](https://github.com/ghassanarnouk/My-Linux-World/wiki/Vim)\
-Raspberry Pi Case: [Argon One M.2](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2)
-Fedora 34 -> Fedora 35: [Depencies and Compatibility]()
+Raspberry Pi Case: [Argon One M.2](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2)\
+Fedora 34 ➡️ Fedora 35: [Depencies and Compatibility]()
