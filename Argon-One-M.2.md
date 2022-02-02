@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-Section 1: [Installing Argon One Script]()\
+Section 1: [Installing Argon One Script](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2#section-1-installing-argon-one-scripts)\
 Section 2: [Uninstall Argon One Script](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2#section-1-uninstall-argon-one-script)\
 Section 3: [Customize Fan Settings](https://github.com/ghassanarnouk/My-Linux-World/wiki/Argon-One-M.2#section-2-customize-fan-settings)
 
