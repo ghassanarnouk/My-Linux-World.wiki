@@ -1,2 +1,2 @@
-* To change the root user password, perform the following command: `sudo passwd root`\
+* To change the root user password, perform the following command: `sudo passwd root`
 * To connect to the Raspberry Pi using Cygwin, providing the Pi and the windows machine are on the same network, perform the following command: `ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -X ghassan@<ip-address>`
